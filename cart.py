@@ -6,8 +6,8 @@ def cart(arr):
     #   n = arr[i][2]
     #   qty = int(n)
       name = arr[i].split(" ")[0]
-      n = arr[i].split(" ")[1]
-      qty = int(n)
+      x = arr[i].split(" ")[1]
+      qty = int(x)
  
 
       if name == "M":

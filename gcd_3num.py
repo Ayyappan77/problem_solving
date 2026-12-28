@@ -5,7 +5,7 @@ d = int(input())
 
 
 
-def gcd3(a,b,d):
+def gcd3num(a,b,d):
     while b > 0:
         temp = b 
         b = a % b
@@ -18,4 +18,4 @@ def gcd3(a,b,d):
     print("Gcd:",c)
 
 
-gcd3(a,b,d)
+gcd3num(a,b,d)

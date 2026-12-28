@@ -1,4 +1,4 @@
-from binarysearch import binary_search
+
 target = int(input())
 def Binarysearch(arr,target):
     low = 0
@@ -22,4 +22,3 @@ def Binarysearch(arr,target):
     print("position:",res)
 
 Binarysearch([10,15,28,29,30,31,34,39,41,50,90,99,100],target)
-binary_search([10,15,28,29,30,31,34,39,41,50,90,99,100],target)
